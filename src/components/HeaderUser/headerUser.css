@@ -1,0 +1,133 @@
+
+.site-header {
+  min-height: 80px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #000000;
+  box-shadow: 0 18px 60px -1px #18317a;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.routes-pages {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 6vw, 100px);
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 4px;
+
+  color: #f5f7ff;
+  text-decoration: none;
+  font-size: 15px;
+  white-space: nowrap;
+
+  border-bottom: 2px solid transparent;
+}
+
+.nav-link img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff;
+  border-bottom-color: #3b82f6;
+}
+
+.header-account {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.header-profile-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+
+  border: 2px solid #347fc9;
+  border-radius: 50%;
+  overflow: hidden;
+
+  transition: 0.25s;
+}
+
+.header-profile-link:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px #347fc9;
+}
+
+.header-profile-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.account-button {
+  display: inline-block;
+  border: 1px solid #7c91c9;
+  border-radius: 6px;
+  padding: 9px 16px;
+  background: transparent;
+  color: #ffffff;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.account-button:hover {
+  background: #18317a;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .routes-pages {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .nav-link {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+  }
+
+  .nav-link img {
+    width: 24px;
+    height: 24px;
+  }
+}

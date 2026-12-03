@@ -1,0 +1,34 @@
+.page_content {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 80px;
+
+  width: min(1500px, calc(100% - 80px));
+  min-height: 75vh;
+  margin: 0 auto;
+  padding: 48px 0;
+  box-sizing: border-box;
+}
+
+.home_page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+}
+
+.home_page h1 {
+  margin: 8px 0 16px;
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  line-height: 1.15;
+}
+
+.home_page p {
+  max-width: 650px;
+  line-height: 1.7;
+  color: #c6ccda;
+}
+

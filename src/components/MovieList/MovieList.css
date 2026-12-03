@@ -1,0 +1,13 @@
+
+.movie-section {
+    width: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 3rem;
+    width: 100%;
+}

@@ -1,0 +1,15 @@
+.page-content.role-dashboard{
+    width:min(1100px,calc(100% - 40px));
+    margin:0 auto;
+    padding:56px 0 72px;
+    color:#f5f7ff
+}
+
+.role-dashboard .eyebrow{
+    color:#9eb8ff;
+    font-size:.8rem;
+    letter-spacing:.16em;
+    font-weight:700
+}
+
+.role-dashboard h1{font-size:clamp(2rem,4vw,3rem);margin:.4rem 0 1rem}.role-dashboard>p:not(.eyebrow){max-width:720px;color:#c5ccdc;line-height:1.7}.role-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}.role-cards article{border:1px solid #263454;border-radius:14px;padding:24px;background:#0c1427;min-height:180px}.role-cards h2{font-size:1.2rem;margin-top:0}.role-cards p{color:#c5ccdc;line-height:1.55}.role-cards a{display:inline-block;color:#b8ccff;margin-top:8px}.feature-pending{display:inline-block;margin-top:8px;color:#c9c9d3;font-size:.9rem}@media(max-width:760px){.role-cards{grid-template-columns:1fr}.page-content.role-dashboard{padding-top:32px}}

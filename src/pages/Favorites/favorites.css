@@ -1,0 +1,127 @@
+
+.favorites-page {
+  width: 100%;
+  min-height: 650px;
+  padding: 48px 5%;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+
+.favorites-container {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.favorites-title {
+  margin: 0 0 48px;
+  color: #ffffff;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.favorites-grid {
+  margin-top: 6rem;
+  display: grid;
+
+  /* Exatamente 5 filmes por linha */
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+
+  justify-content: c;
+  gap: 32px 28px;
+
+  max-width: 1500px;
+}
+
+.favorite-movie {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  color: #ffffff;
+  text-decoration: none;
+  transition: transform 0.25s ease;
+}
+
+.favorite-movie:hover {
+  transform: translateY(-7px);
+}
+
+.favorite-poster {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 7px;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.3);
+
+  transition: box-shadow 0.25s ease;
+}
+
+.favorite-movie:hover .favorite-poster {
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.35);
+}
+
+.favorite-movie h3 {
+  margin: 10px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.favorite-poster-placeholder {
+  display: flex;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 7px;
+  background: #10213d;
+  color: #aabbd3;
+  text-align: center;
+}
+
+.favorites-feedback {
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 10px;
+}
+
+.favorites-error {
+  color: #ffb6b6;
+}
+
+.favorites-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 350px;
+  text-align: center;
+}
+
+.favorites-empty-icon {
+  color: #a9bce0;
+  font-size: 65px;
+}
+
+.favorites-empty h2 {
+  margin: 12px 0;
+}
+
+.favorites-empty p {
+  color: #c5d1e5;
+}
+
+.favorites-browse-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 11px 24px;
+  border-radius: 7px;
+  background: #1a367c;
+  color: #ffffff;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}

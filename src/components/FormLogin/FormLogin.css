@@ -1,0 +1,238 @@
+.auth-screen {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(420px, 1fr);
+  background-color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.auth-panel {
+  background-image: url("../../assets/Login.png");
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 430px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 18rem;
+  margin-left: 70rem;
+}
+
+.auth-form h1 {
+  font-weight: 400;
+  font-size: clamp(25px, 2.4vw, 34px);
+  text-align: center;
+  margin: 0 0 44px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 26px;
+}
+
+
+.auth-field input {
+  width: 100%;
+  height: 42px;
+  border: 1px solid #777;
+  border-radius: 7px;
+  background: #858383;
+  color: #fff;
+  padding: 0 12px;
+  outline: none;
+  font-size: 13px;
+}
+
+.auth-field input::placeholder {
+  color: #e4e4e4;
+}
+
+.auth-field input:focus {
+  border-color: #2d65e8;
+  box-shadow: 0 0 0 2px #173a8b;
+}
+
+.auth-submit {
+  align-self: center;
+  margin-top: 16px;
+  width: min(100%, 162px);
+  height: 42px;
+  border: 1px solid #164bd0;
+  border-radius: 7px;
+  background: #06143a;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  background: #102b70;
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.auth-switch {
+  position: absolute;
+  z-index: 2;
+  right: -1px;
+  top: 0;
+  width: min(290px, 80%);
+  height: 122px;
+  border: 1px solid #173b8a;
+  border-top: 0;
+  border-radius: 0 0 150px 150px;
+  background: #061238;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+  text-align: center;
+  padding: 18px;
+}
+
+.auth-switch span {
+  font-size: 14px;
+}
+
+.auth-switch a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+.auth-error {
+  margin: 0 0 10px;
+  color: #ff9a9a;
+  font-size: 14px;
+  text-align: center;
+}
+
+.auth-help {
+  color: #aaa;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 18px;
+}
+
+.auth-register .auth-panel {
+  padding-top: 40px;
+  padding-bottom: 35px;
+}
+
+.auth-register .auth-form h1 {
+  margin-bottom: 25px;
+}
+
+.auth-register .auth-field {
+  margin-bottom: 13px;
+}
+
+.auth-register .auth-field input {
+  height: 38px;
+}
+
+.auth-register .auth-submit {
+  margin-top: 12px;
+}
+
+.auth-art-register {
+  background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0.1)), url("../../assets/banner_moana.png");
+}
+
+.auth-register .auth-switch {
+  left: 0;
+  right: auto;
+}
+
+.auth-success {
+  margin: 0 0 12px;
+  color: #8de6a9;
+  font-size: 14px;
+  text-align: center;
+}
+
+.auth-success p {
+  margin: 0 0 8px;
+}
+
+.auth-success button {
+  border: 0;
+  background: transparent;
+  color: #b8ccff;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .auth-screen {
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+  }
+  
+  .auth-art {
+    min-height: 28vh;
+    height: 28vh;
+    background-position: center 30%;
+  }
+  
+  .auth-art::after {
+    background: linear-gradient(0deg, #000, transparent 65%);
+  }
+  
+  .auth-switch {
+    width: 220px;
+    height: 88px;
+    right: 0;
+    gap: 8px;
+    padding: 10px;
+  }
+  
+  .auth-switch span {
+    font-size: 12px;
+  }
+  
+  .auth-switch a {
+    font-size: 14px;
+  }
+  
+  .auth-panel {
+    padding: 36px 24px 48px;
+  }
+  
+  .auth-form h1 {
+    margin-bottom: 30px;
+  }
+  
+  .auth-field {
+    margin-bottom: 20px;
+  }
+  
+  .auth-submit {
+    margin-top: 10px;
+  }
+  
+  .auth-register .auth-panel {
+    padding-top: 25px;
+  }
+  
+  .auth-register .auth-form h1 {
+    margin-bottom: 20px;
+  }
+  
+  .auth-register .auth-field {
+    margin-bottom: 12px;
+  }
+}

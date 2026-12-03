@@ -1,0 +1,50 @@
+
+.home_page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+}
+
+.home_page h1 {
+  margin: 8px 0 16px;
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  line-height: 1.15;
+}
+
+.home_page p {
+  max-width: 650px;
+  line-height: 1.7;
+  color: #ffffff;
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  letter-spacing: 0.16em;
+  font-weight: 700;
+}
+
+/* Botão */
+.primary_link {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  background: #18317A;
+  color: white;
+  text-decoration: none;
+}
+
+.primary_link:hover {
+  background: #2448A5;
+}
+
+/* Carrossel*/
+.page_content > .carousel {
+  width: 100%;
+  min-width: 0;
+  align-self: center;
+}
+

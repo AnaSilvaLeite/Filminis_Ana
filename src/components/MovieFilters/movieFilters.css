@@ -1,0 +1,32 @@
+.movie-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 150px));
+  justify-content: center;
+  gap: 34px;
+  width: 100%;
+  padding: 10px 20px 24px;
+  box-sizing: border-box;
+}
+
+.movie-filter-select {
+  width: 100%;
+  height: 28px;
+  padding: 0 12px;
+  border: 0px solid #b8b8b8;
+  border-radius: 8px;
+  background-color: #0d1236;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  outline: none;
+}
+
+.movie-filter-select:focus {
+  border-color: #28428a;
+}
+
+.movie-filter-select option {
+  background-color: #0d1236;
+  color: #ffffff;
+}

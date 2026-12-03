@@ -1,0 +1,370 @@
+
+/* ==========================================
+   PÁGINA DE SOLICITAÇÃO DE FILMES
+========================================== */
+
+.plus-page {
+  min-height: calc(100vh - 65px);
+  padding: 40px 5% 60px;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+
+/* FORMULÁRIO */
+
+.plus-form {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 0.9fr;
+  align-items: start;
+  gap: 35px;
+
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* PÔSTER */
+
+.plus-poster-column {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-top: 35px;
+}
+
+.plus-poster-preview {
+  width: 100%;
+  height: clamp(340px, 30vw, 440px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+  border-radius: 10px;
+  background: #171717;
+}
+
+.plus-poster-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.plus-poster-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.plus-poster-placeholder p {
+  margin: 0;
+  font-size: 15px;
+}
+
+/* COLUNA CENTRAL */
+
+.plus-fields-column {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.plus-fields-column h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+/* COLUNA DIREITA */
+
+.plus-side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 8px;
+}
+
+/* CAMPOS */
+
+.plus-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  min-width: 0;
+}
+
+.plus-field label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.plus-field input,
+.plus-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+
+  border: none;
+  border-radius: 6px;
+  outline: none;
+
+  background: #808080;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.plus-field input {
+  height: 43px;
+  padding: 0 12px;
+}
+
+.plus-field textarea {
+  height: 210px;
+  padding: 12px;
+  resize: vertical;
+}
+
+.plus-field input::placeholder,
+.plus-field textarea::placeholder {
+  color: #eeeeee;
+}
+
+.plus-field input:focus,
+.plus-field textarea:focus {
+  outline: 2px solid #315ac0;
+}
+
+/* BOTÃO */
+
+.plus-submit {
+  align-self: flex-end;
+  width: 155px;
+  height: 45px;
+  margin-top: 8px;
+
+  border: 1px solid #18317a;
+  border-radius: 6px;
+
+  background: #07143a;
+  color: #ffffff;
+
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.plus-submit:hover {
+  background: #18317a;
+}
+
+.plus-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* MENSAGENS */
+
+.plus-error {
+  color: #ff7777;
+  font-size: 13px;
+}
+
+
+/* ==========================================
+   PAINEL DO ADMINISTRADOR
+========================================== */
+
+.approval-page {
+  min-height: calc(100vh - 65px);
+  box-sizing: border-box;
+  padding: 35px 5% 60px;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      #172e70 0%,
+      #07132e 48%,
+      #000000 100%
+    );
+}
+
+.approval-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  max-width: 1250px;
+  margin: 0 auto 35px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #263d76;
+}
+
+.approval-heading span {
+  color: #a9c4ff;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.approval-heading h1 {
+  margin: 12px 0;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.approval-heading p {
+  margin: 0;
+  color: #c4cce0;
+  font-size: 14px;
+}
+
+.approval-refresh:hover {
+  background: #244b9c;
+}
+
+.approval-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 650px;
+  min-height: 260px;
+  margin: 50px auto;
+  padding: 30px;
+  border: 1px solid #253d75;
+  border-radius: 12px;
+  background: rgba(12, 27, 65, 0.85);
+  text-align: center;
+}
+
+.approval-empty span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #173d7c;
+  color: #ffffff;
+  font-size: 27px;
+}
+
+.approval-empty h2 {
+  margin: 20px 0 8px;
+  font-size: 20px;
+}
+
+.approval-empty p {
+  color: #b8c4df;
+  font-size: 13px;
+}
+
+.approval-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.approval-card {
+  overflow: hidden;
+  border: 1px solid #263d76;
+  border-radius: 10px;
+  background: #0c1938;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.approval-card:hover {
+  transform: translateY(-5px);
+  border-color: #5279d6;
+}
+
+.approval-poster {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 310px;
+  overflow: hidden;
+  background: #151515;
+  color: #aeb9d1;
+  font-size: 13px;
+}
+
+.approval-poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.approval-information {
+  padding: 18px;
+}
+
+.approval-information h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.approval-information p {
+  margin: 0 0 18px;
+  color: #aeb9d1;
+  font-size: 13px;
+}
+
+.approval-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.approval-actions button {
+  flex: 1;
+  height: 37px;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.approval-yes {
+  background: #176b45;
+}
+
+.approval-yes:hover {
+  background: #218b5b;
+}
+
+.approval-no {
+  background: #8c2635;
+}
+
+.approval-no:hover {
+  background: #b52d41;
+}
+
+.approval-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.approval-page .plus-error {
+  max-width: 1250px;
+  margin: 0 auto 20px;
+}
+
+.plus-feedback {
+  color: #ffffff;
+  text-align: center;
+  padding: 40px;
+}

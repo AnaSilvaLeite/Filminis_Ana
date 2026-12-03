@@ -1,0 +1,35 @@
+
+.latest-movies-section {
+    border-radius: 12px;
+    margin-left: 8rem;
+    margin-bottom: 5rem;
+}
+
+.latest-movies-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 35px;
+    width: 90%;
+}
+
+
+.latest-movies-grid .movie-card h3 {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 10px;
+    line-height: 1.4;
+}
+
+.latest-movies-grid .movie-card h4 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.home-movies-feedback {
+    color: #ffffff;
+    text-align: center;
+    font-size: 16px;
+    margin-top: 3rem;
+    padding: 20px;
+}

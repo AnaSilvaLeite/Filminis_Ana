@@ -1,0 +1,8 @@
+.muted-message { color: #aab3c8; }
+.movie-section { padding: 12px 0; }
+.movie-section h2 { margin-bottom: 2rem; text-align: center; font-size: clamp(1.4rem, 3vw, 2rem); }
+.movie-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 28px; }
+.movie-card { min-width: 0; text-align: center; }
+.movie-card img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; }
+.movie-card h3 { margin: 10px 0 6px; font-size: 1rem; text-align: left; }
+.movie-card h4 { margin: 0; color: #c6ccda; text-align: left; font-weight: 400; }

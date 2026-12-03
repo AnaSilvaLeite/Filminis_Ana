@@ -1,0 +1,41 @@
+
+.movie-results-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 10px 4rem 20px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.clear-filters-button {
+  padding: 8px 14px;
+  border: 0px solid #8ea9ed;
+  border-radius: 8px;
+  background: #24427f;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.clear-filters-button:hover {
+  background: #24427f;
+}
+
+.movie-feedback,
+.no-movies {
+  padding: 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.movie-feedback-error {
+  color: #ffb6b6;
+}
+
+@media (max-width: 600px) {
+  .movie-results-info {
+    margin-right: 1rem;
+    margin-left: 1rem;
+  }
+}

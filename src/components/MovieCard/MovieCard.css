@@ -1,0 +1,35 @@
+
+.movie-card {
+    width: 100%;
+    min-width: 0;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.movie-card a {
+    display: block;
+    width: 100%;
+}
+
+.posters-img {
+    display: block;
+    width: 80%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: box-shadow 0.35s ease;
+}
+
+.posters-img:hover {
+    box-shadow: 0 0 20px 1px rgba(255, 255, 255, 0.8); 
+}
+
+.movie-card h3 {
+    font-size: 20px;
+    margin: 1rem 0;
+}
+
+.movie-card h4 {
+    font-size: 14px;
+    margin: 0;
+}
